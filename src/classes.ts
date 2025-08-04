@@ -22,3 +22,13 @@ const acc = new Account("Ali", 500, 12345);
 acc.deposit(100);
 
 console.log(acc.getBalance()); // 600
+
+class Person {
+  constructor(private name: string) {}
+
+  getName() {
+    console.log(this.name);
+  }
+}
+const p2 = new Person("Ahmad");
+p2.getName();

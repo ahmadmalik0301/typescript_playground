@@ -3,12 +3,12 @@ let age: number = 22;
 let isStudent: boolean = true;
 
 //inference
-let city = "Lahore";
+let city = "Lahor";
 
 let numbers: number[] = [1, 2, 3];
 
 //tuples (fixed sized and typed array)
-let person: [string, number] = ["Ali", 25]; // fixed order and length
+let person: [string, number] = ["Ali", 25]; // fixed order and lengt
 
 let myAge: number | string;
 myAge = 22;

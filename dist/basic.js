@@ -4,10 +4,10 @@ let username = "Ahmad";
 let age = 22;
 let isStudent = true;
 //inference
-let city = "Lahore";
+let city = "Lahor";
 let numbers = [1, 2, 3];
 //tuples (fixed sized and typed array)
-let person = ["Ali", 25]; // fixed order and length
+let person = ["Ali", 25]; // fixed order and lengt
 let myAge;
 myAge = 22;
 myAge = "22";
