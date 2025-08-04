@@ -8,3 +8,9 @@ let city = "Lahore";
 let numbers = [1, 2, 3];
 //tuples (fixed sized and typed array)
 let person = ["Ali", 25]; // fixed order and length
+let myAge;
+myAge = 22;
+myAge = "22";
+let gender;
+gender = "Female";
+gender = "Male";

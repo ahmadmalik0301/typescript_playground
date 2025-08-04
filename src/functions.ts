@@ -1,11 +1,11 @@
-function greet(name: string): string {
+function greet(name: string = "Bilal"): string {
   return `Hello, ${name}!`;
 }
 
 const add = (a: number, b: number): number => a + b;
 
 console.log(greet("Ahmad"));
-console.log(add(3,4));
+console.log(add(3, 4));
 interface Products {
   id: number;
   title: string;
@@ -18,13 +18,13 @@ interface Products {
     count: number;
   };
 }
-async function fetchProduct() : Promise<Products> {
-  const res = await fetch('https://fakestoreapi.com/products/1');
-  
+async function fetchProduct(): Promise<Products> {
+  const res = await fetch("https://fakestoreapi.com/products/1");
+
   if (!res.ok) {
     throw new Error("Failed to fetch user");
   }
-  
+
   const data = await res.json();
   return data;
 }
@@ -37,4 +37,3 @@ async function fetchProduct() : Promise<Products> {
     console.error(error);
   }
 })();
-
